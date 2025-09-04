@@ -1,0 +1,56 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    line-height: 1.4;
+    padding: 16px;
+}
+
+.site-header {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.site-header h1 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+/* Estado inicial: nav como inline para ver el comportamiento */
+.site-nav a {
+    display: inline;
+    color: #0a66c2;
+    text-decoration: none;
+    margin-right: 16px;
+    /* margen horizontal sí aplica en inline */
+}
+
+/* Tarjetas: empezamos “naive” con block */
+.cards {}
+
+.card {
+    display: block;
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #fafafa;
+}
+
+.card h2 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.card .btn {
+    display: inline-block;
+    /* botón que respeta width/height */
+    background: #111;
+    color: #fff;
+    padding: 8px 12px;
+    text-decoration: none;
+    margin-top: 8px;
+}
